@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_block_text_blocks",
+  "info": {
+    "displayName": "text-block",
+    "icon": "layer"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "content": {
+      "type": "blocks"
+    },
+    "button": {
+      "type": "component",
+      "component": "buildingblocks.button",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

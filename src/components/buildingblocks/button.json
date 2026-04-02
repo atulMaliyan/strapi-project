@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_buildingblocks_buttons",
+  "info": {
+    "displayName": "button",
+    "icon": "hashtag"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
